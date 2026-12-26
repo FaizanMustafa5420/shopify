@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in - Shopify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body class="login-body shopify-login">
+  <header class="shopify-topbar">
+    <a href="index.html" class="shopify-brand" aria-label="Shopify home">
+      <img src="images/sign.svg" alt="">
+    </a>
+  </header>
+
+  <main class="login-container shopify-auth-shell" aria-labelledby="loginHeading">
+    <div class="shopify-login-card">
+      <div class="login-card-header">
+        <h1 id="loginHeading">Log in</h1>
+        <p class="login-subtitle">Continue to Shopify</p>
+      </div>
+
+      <form id="loginForm" class="login-form" novalidate>
+        <div id="emailStep" class="form-step">
+          <label for="loginEmail" class="field-label">Email</label>
+          <input
+            id="loginEmail"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+          <div id="emailErrorWrap" class="error-row" hidden>
+            <span class="error-badge" aria-hidden="true">!</span>
+            <span id="emailError" class="field-error" aria-live="polite"></span>
+          </div>
+          <button type="button" id="nextBtn" class="btn-continue">Continue with email</button>
+        </div>
+
+        <div id="passwordStep" class="form-step" hidden>
+          <div class="email-badge">
+            <span id="selectedEmailText"></span>
+            <button type="button" id="changeEmailBtn" class="link-btn">Change email</button>
+          </div>
+
+          <label for="loginPassword" class="field-label">Password</label>
+          <div class="password-field-wrap">
+            <input
+              id="loginPassword"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+            <button
+              type="button"
+              id="togglePasswordBtn"
+              class="toggle-password-btn"
+              aria-label="Show password"
+              aria-pressed="false"
+            >
+              <svg id="eyeOpenIcon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 5c-5 0-9.27 3.11-11 7 1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"
+                />
+              </svg>
+              <svg id="eyeClosedIcon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" hidden>
+                <path
+                  fill="currentColor"
+                  d="M2.1 3.51 3.51 2.1l18.39 18.39-1.41 1.41-2.61-2.61A11.83 11.83 0 0 1 12 19c-5 0-9.27-3.11-11-7a11.79 11.79 0 0 1 4.49-5.38L2.1 3.51zm5.82 5.82 1.56 1.56A3 3 0 0 0 13.11 14.5l1.56 1.56A5 5 0 0 1 7.92 9.33zM12 7a5 5 0 0 1 5 5c0 .65-.13 1.27-.35 1.84l2.19 2.19A11.77 11.77 0 0 0 23 12c-1.73-3.89-6-7-11-7-1.46 0-2.86.27-4.15.76l1.73 1.73C10.35 7.17 11.16 7 12 7z"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div id="passwordErrorWrap" class="error-row" hidden>
+            <span class="error-badge" aria-hidden="true">!</span>
+            <span id="passwordError" class="field-error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn-continue">Log in</button>
+        </div>
+      </form>
+
+      <section id="loggedInSection" class="logged-in-card" aria-live="polite" hidden>
+        <h2>Signed in</h2>
+        <p class="signed-in-email">Email: <span id="activeUserEmail"></span></p>
+        <p id="loginMethodText" class="login-meta"></p>
+        <button type="button" id="logoutBtn" class="btn-logout">Sign out</button>
+      </section>
+
+      <div class="divider-line" id="loginDivider" role="separator">
+        <span>or</span>
+      </div>
+
+      <button type="button" class="btn-passkey" id="passkeyLoginBtn">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-3.33 0-6 1.79-6 4v2h7.2a5.5 5.5 0 0 1 4.8-6.92A10.9 10.9 0 0 0 12 14zm6.5 1a3.5 3.5 0 0 0-3.46 4H13v2h2.04A3.5 3.5 0 1 0 18.5 15zm0 5a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 18.5 20z"
+          />
+        </svg>
+        <span>Sign in with passkey</span>
+      </button>
+
+      <section class="social-auth-grid" id="socialAuth" aria-label="Continue with another account">
+        <button type="button" class="btn-social-tile" id="googleLoginBtn" data-provider="Google" aria-label="Continue with Google">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="#EA4335" d="M12 5c1.64 0 3.11.57 4.27 1.68l3.2-3.2C17.52 1.66 14.95 0.5 12 0.5 7.36 0.5 3.35 3.16 1.39 7.04l3.73 2.89C6.02 7.1 8.76 5 12 5z" />
+            <path fill="#4285F4" d="M23.49 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46c-.28 1.5-1.12 2.77-2.38 3.62l3.66 2.84c2.14-1.97 3.45-4.88 3.45-8.65z" />
+            <path fill="#FBBC05" d="M5.12 14.07A7.22 7.22 0 0 1 4.74 12c0-.72.13-1.42.38-2.07L1.39 7.04A11.95 11.95 0 0 0 0.5 12c0 1.93.46 3.75 1.29 5.36l3.33-3.29z" />
+            <path fill="#34A853" d="M12 23.5c3.24 0 5.96-1.07 7.95-2.91l-3.66-2.84c-1.08.72-2.46 1.15-4.29 1.15-3.24 0-5.98-2.19-6.96-5.13l-3.65 2.82C3.34 20.84 7.35 23.5 12 23.5z" />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-social-tile" id="appleLoginBtn" data-provider="Apple" aria-label="Continue with Apple">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path
+              fill="#111827"
+              d="M16.36 12.64c-.02-2.16 1.76-3.2 1.84-3.25-1-1.47-2.56-1.67-3.12-1.69-1.33-.13-2.59.78-3.26.78-.68 0-1.72-.76-2.83-.74-1.45.02-2.79.85-3.54 2.15-1.51 2.62-.39 6.5 1.08 8.63.72 1.04 1.58 2.21 2.71 2.17 1.09-.04 1.5-.7 2.81-.7 1.31 0 1.69.7 2.83.68 1.17-.02 1.91-1.06 2.62-2.1.83-1.21 1.17-2.38 1.19-2.44-.03-.01-2.31-.89-2.33-3.49zM14.21 6.32c.6-.73 1-1.74.89-2.75-.86.03-1.91.57-2.53 1.3-.55.64-1.04 1.67-.91 2.65.96.07 1.95-.49 2.55-1.2z"
+            />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-social-tile" id="facebookLoginBtn" data-provider="Facebook" aria-label="Continue with Facebook">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path
+              fill="#1877F2"
+              d="M24 12a12 12 0 1 0-13.88 11.85v-8.38H7.08V12h3.04V9.36c0-3 1.79-4.66 4.53-4.66 1.31 0 2.68.23 2.68.23v2.95h-1.51c-1.49 0-1.95.92-1.95 1.87V12h3.32l-.53 3.47h-2.79v8.38A12 12 0 0 0 24 12z"
+            />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-social-tile" id="whatsappLoginBtn" data-provider="WhatsApp" aria-label="Continue with WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path
+              fill="#25D366"
+              d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.24-8.42zM12.06 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.75.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.87-9.87 9.87zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49s1.07 2.89 1.22 3.09c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"
+            />
+          </svg>
+        </button>
+      </section>
+
+      <footer class="login-prompt" id="signupPrompt">
+        <p>New to Shopify? <a href="signup.html" id="signupLink">Get started →</a></p>
+      </footer>
+    </div>
+
+    <footer class="shopify-legal-footer">
+      <a href="#help" class="need-help-link">Need Help?</a>
+      <p class="legal-line">
+        By clicking create account, you agree to the
+        <a href="#terms">Terms</a> and <a href="#privacy">Privacy Policy</a>,
+        and to receive marketing emails from Shopify. Unsubscribe anytime.
+      </p>
+    </footer>
+  </main>
+
+  <script type="module" src="login.js"></script>
+</body>
+</html>

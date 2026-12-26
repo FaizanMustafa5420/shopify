@@ -1,0 +1,362 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body.signup-body.shopify-signup {
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 18px 24px 24px !important;
+  background: #040506 !important;
+  color: #ffffff !important;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  display: flex !important;
+  flex-direction: column !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+.shopify-topbar {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+}
+
+.shopify-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.shopify-bag-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.shopify-wordmark {
+  font-size: 21px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+main.signup-container.shopify-auth-shell {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin: auto !important;
+  padding: 8px 0 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.shopify-hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.shopify-hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(34px, 3.6vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.shopify-subtitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  color: #b4b9c2;
+}
+
+.shopify-card {
+  width: 100% !important;
+  max-width: 408px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  border-radius: 26px !important;
+  padding: 20px 20px 22px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55) !important;
+}
+
+.shopify-card .signup-form,
+.shopify-card .form-step {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.floating-field {
+  position: relative;
+  width: 100%;
+}
+
+.shopify-card .floating-field input {
+  width: 100% !important;
+  height: 60px !important;
+  padding: 22px 16px 8px !important;
+  border: 1.5px solid #121417 !important;
+  border-radius: 14px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  outline: none !important;
+}
+
+.floating-field label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 15px;
+  color: #6b7280;
+  pointer-events: none;
+  transition: top 0.14s ease, transform 0.14s ease, font-size 0.14s ease, color 0.14s ease;
+}
+
+.floating-field input:focus + label,
+.floating-field input:not(:placeholder-shown) + label {
+  top: 9px;
+  transform: none;
+  font-size: 12.5px;
+  color: #4b5563;
+}
+
+.email-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  font-size: 13px;
+  color: #111827;
+}
+
+.link-btn {
+  border: none;
+  background: transparent;
+  color: #111827;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+.password-field-wrap input {
+  padding-right: 46px !important;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #4b5563;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.shopify-card .error-row[hidden] {
+  display: none !important;
+}
+
+.shopify-card .error-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 10px !important;
+  padding-left: 2px !important;
+  font-size: 13px !important;
+  line-height: 1.35 !important;
+  color: #b91c1c !important;
+}
+
+.error-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.shopify-card .btn-next.btn-continue {
+  width: 100% !important;
+  height: 54px !important;
+  margin-top: 14px !important;
+  border: none !important;
+  border-radius: 999px !important;
+  background: radial-gradient(ellipse 88% 95% at 50% 0%, #3d4046 0%, #1d1f23 62%, #111316 100%) !important;
+  color: #ffffff !important;
+  font-family: inherit !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+}
+
+.shopify-card .divider {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 16px 0 12px !important;
+  font-size: 13.5px !important;
+  color: #374151 !important;
+}
+
+.shopify-card .divider::before,
+.shopify-card .divider::after {
+  display: none !important;
+}
+
+.shopify-card .social-auth.social-auth--icons {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin-bottom: 16px !important;
+}
+
+.shopify-card .btn-social-icon {
+  width: 62px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+}
+
+.shopify-card .btn-social-icon:hover {
+  background: #f9fafb !important;
+}
+
+.shopify-card .login-prompt {
+  text-align: center !important;
+  font-size: 13.5px !important;
+  color: #4b5563 !important;
+  margin: 0 !important;
+}
+
+.shopify-card .login-prompt p {
+  margin: 0 !important;
+}
+
+.shopify-card .login-prompt a {
+  color: #111827 !important;
+  font-weight: 500 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
+}
+
+.signed-up-card {
+  text-align: center;
+  padding: 8px 4px;
+}
+
+.signed-up-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #111827;
+}
+
+.signed-up-email,
+.signup-meta {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.btn-logout {
+  height: 44px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 999px;
+  background: #111827;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Last line & Need Help footer */
+.shopify-legal-footer {
+  margin-top: 48px !important;
+  text-align: center !important;
+  color: #c7ccd4;
+}
+
+.need-help-link {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.need-help-link:hover {
+  text-decoration: underline;
+}
+
+.shopify-legal-footer .legal-line {
+  margin: 0;
+  font-size: 13px !important;
+  line-height: 4.45;
+  color: #c7ccd4 !important;
+  white-space: nowrap !important;
+}
+
+.legal-line a {
+  color: #ffffff;
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .shopify-legal-footer .legal-line {
+    white-space: normal !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 500px) {
+  html,
+  body.signup-body.shopify-signup {
+    padding: 16px 14px 24px !important;
+  }
+
+  .shopify-card {
+    padding: 20px 16px !important;
+    border-radius: 22px !important;
+  }
+}

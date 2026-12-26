@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Admin — d36vhz-2s (Preview)</title>
+  <link rel="stylesheet" href="user.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar Navigation">
+      <div class="sidebar-top">
+        <a href="#home" class="brand-link" id="brandHome">
+          <img class="nn" src="images/nn.svg" alt="" />
+        </a>
+        <button type="button" class="icon-btn" id="collapseBtn" title="Toggle sidebar" aria-label="Toggle sidebar">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="4" width="18" height="16" rx="2" />
+            <line x1="9" y1="4" x2="9" y2="20" />
+          </svg>
+        </button>
+      </div>
+
+      <button type="button" class="search-trigger" id="searchTrigger">
+        <span class="search-trigger-left">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <span class="hide-when-collapsed">Search</span>
+        </span>
+        <kbd class="hide-when-collapsed">Ctrl K</kbd>
+      </button>
+
+      <nav class="nav-list" id="navList">
+        <button type="button" class="nav-link active" data-view="Home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z" /></svg>
+          <span class="hide-when-collapsed">Home</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Orders">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18" /></svg>
+          <span class="hide-when-collapsed">Orders</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" /><circle cx="7" cy="7" r="1.5" /></svg>
+          <span class="hide-when-collapsed">Products</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Customers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 20a8 8 0 0 1 16 0" /></svg>
+          <span class="hide-when-collapsed">Customers</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Growth">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 20a8 8 0 1 1 8-8" /><path d="M12 12l5-5" /></svg>
+          <span class="hide-when-collapsed">Growth</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Discounts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 5L5 19" /><circle cx="6.5" cy="6.5" r="2.5" /><circle cx="17.5" cy="17.5" r="2.5" /></svg>
+          <span class="hide-when-collapsed">Discounts</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Content">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="8.5" cy="9.5" r="1.5" /><path d="M21 15l-5-5L5 20" /></svg>
+          <span class="hide-when-collapsed">Content</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Markets">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3a14 14 0 0 1 0 18" /></svg>
+          <span class="hide-when-collapsed">Markets</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Analytics">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="6" y1="20" x2="6" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="18" y1="20" x2="18" y2="14" /></svg>
+          <span class="hide-when-collapsed">Analytics</span>
+        </button>
+
+        <div class="nav-group-label hide-when-collapsed">Sales channels</div>
+        <button type="button" class="nav-link" data-view="Online Store">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9l1-5h16l1 5" /><path d="M5 9v11h14V9" /></svg>
+          <span class="hide-when-collapsed">Online Store</span>
+        </button>
+        <button type="button" class="nav-link" data-view="Agentic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82" /></svg>
+          <span class="hide-when-collapsed">Agentic</span>
+        </button>
+
+        <div class="nav-group-label hide-when-collapsed">Apps</div>
+        <button type="button" class="nav-link" data-view="Apps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+          <span class="hide-when-collapsed">Add</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="nav-link" data-view="Settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" /></svg>
+          <span class="hide-when-collapsed">Settings</span>
+        </button>
+
+        <div class="store-row">
+          <span class="ms-badge">MS</span>
+          <span class="store-name hide-when-collapsed" id="sidebarStoreName">My Store</span>
+          <button type="button" class="bell-btn hide-when-collapsed" id="bellBtn" title="Notifications" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="trial-box hide-when-collapsed">
+          <div class="trial-label" id="trialLabel">Trial ends in 2 days</div>
+          <button type="button" class="subscribe-btn" id="subscribeBtn">Subscribe for $1</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <div class="status-strip">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Selling locked</span>
+        <button type="button" class="unlock-pill" id="unlockBtn">Unlock for $1</button>
+      </div>
+
+      <main class="content-container" id="homeView">
+        <header class="hero">
+          <h1>Welcome to Shopify</h1>
+          <p class="hero-sub">
+            Let's set up <button type="button" class="store-rename-btn" id="storeRenameBtn">My Store</button>
+          </p>
+
+          <form class="prompt-box" id="promptForm">
+            <input type="text" class="prompt-input" id="promptInput" placeholder="Help me find a business idea" autocomplete="off" />
+            <div class="prompt-footer">
+              <div class="prompt-left">
+                <button type="button" class="chip-btn" id="recentsBtn">Recents</button>
+              </div>
+              <div class="prompt-right">
+                <button type="button" class="chip-btn" id="attachBtn">+</button>
+                <button type="button" class="chip-btn" id="voiceBtn">Mic</button>
+                <button type="button" class="chip-btn" id="runBtn">Run</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="prompt-output" id="promptOutput" hidden></div>
+        </header>
+
+        <section>
+          <div class="section-header">
+            <h2>Start building your store</h2>
+            <div class="section-meta">
+              <span id="progressText">0 / 5 completed</span>
+              <button type="button" class="btn-ghost" id="resetBtn">Reset State</button>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <article class="card" data-task="product">
+              <div class="card-media" data-slot="product-image">
+                <span class="slot-placeholder">Image Slot: product-image</span>
+              </div>
+              <div class="card-body">
+                <h3>Add something to sell</h3>
+                <p>A title, a price, and a photo is enough to start selling. Add detail later.</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-primary task-action" data-task="product">Add product</button>
+                  <button type="button" class="btn-ghost task-toggle" data-task="product">Mark done</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-task="theme">
+              <div class="card-media" data-slot="theme-image">
+                <span class="slot-placeholder">Image Slot: theme-image</span>
+              </div>
+              <div class="card-body">
+                <h3>Choose your store design</h3>
+                <p>Start with a free theme. You can refine it once you're selling.</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-primary task-action" data-task="theme">Choose theme</button>
+                  <button type="button" class="btn-ghost task-toggle" data-task="theme">Mark done</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-task="payments">
+              <div class="card-media" data-slot="payments-image">
+                <span class="slot-placeholder">Image Slot: payments-image</span>
+              </div>
+              <div class="card-body">
+                <h3>Set up payments</h3>
+                <p>Choose a payment provider to let customers pay by card or digital wallet.</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-primary task-action" data-task="payments">Activate payments</button>
+                  <button type="button" class="btn-ghost task-toggle" data-task="payments">Mark done</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-task="domain">
+              <span class="card-badge">Get $20 back</span>
+              <div class="card-media" data-slot="domain-image">
+                <span class="slot-placeholder">Image Slot: domain-image</span>
+              </div>
+              <div class="card-body">
+                <h3>Claim your store's web address</h3>
+                <p>Give your store a branded URL that's easy to find, trust, and remember.</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-primary task-action" data-task="domain">Set up domain</button>
+                  <button type="button" class="btn-ghost task-toggle" data-task="domain">Mark done</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-task="pakistan">
+              <span class="card-badge">0 tasks completed</span>
+              <div class="card-media" data-slot="pakistan-image">
+                <span class="slot-placeholder">Image Slot: pakistan-image</span>
+              </div>
+              <div class="card-body">
+                <h3>Optimize your store in Pakistan</h3>
+                <p>Get set up to sell with Sidekick's step-by-step guidance, customized for your region.</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-primary task-action" data-task="pakistan">Get started</button>
+                  <button type="button" class="btn-ghost task-toggle" data-task="pakistan">Mark done</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <section class="content-container" id="subView" hidden>
+        <div class="sub-header">
+          <h2 id="subViewTitle">Orders</h2>
+          <button type="button" class="btn-ghost" id="backHomeBtn">Back to Home</button>
+        </div>
+        <div class="sub-card" id="subViewBody"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="overlay" id="searchOverlay" hidden>
+    <div class="dialog">
+      <div class="dialog-top">
+        <input type="text" id="searchInput" placeholder="Search pages or tasks..." />
+        <button type="button" class="btn-ghost" id="closeSearchBtn">Esc</button>
+      </div>
+      <ul id="searchList"></ul>
+    </div>
+  </div>
+
+  <!-- Action Modal -->
+  <div class="overlay" id="actionOverlay" hidden>
+    <div class="dialog">
+      <div class="dialog-top">
+        <strong id="actionTitle">Action</strong>
+        <button type="button" class="btn-ghost" id="closeActionBtn">Close</button>
+      </div>
+      <div class="dialog-body" id="actionBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="user.js"></script>
+</body>
+</html>

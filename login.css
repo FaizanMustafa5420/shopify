@@ -1,0 +1,380 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body.login-body.shopify-login {
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 18px 24px 24px !important;
+  background: #040506 !important;
+  color: #ffffff !important;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  display: flex !important;
+  flex-direction: column !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+.shopify-topbar {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+}
+
+.shopify-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.shopify-bag-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.shopify-wordmark {
+  font-size: 21px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+main.login-container.shopify-auth-shell {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin: auto !important;
+  padding: 12px 0 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.shopify-login-card {
+  width: 100% !important;
+  max-width: 448px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  border-radius: 24px !important;
+  padding: 36px 38px 34px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55) !important;
+}
+
+.login-card-header h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.login-subtitle {
+  margin: 0 0 24px;
+  font-size: 14.5px;
+  color: #4b5563;
+  font-weight: 550;
+}
+
+.login-form .form-step {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.shopify-login-card input[type="email"],
+.shopify-login-card input[type="password"] {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #111827;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.15);
+}
+
+.shopify-login-card input:not(:focus) {
+  border-color: #d1d5db;
+  box-shadow: none;
+}
+
+.email-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  font-size: 13px;
+  color: #111827;
+}
+
+.link-btn {
+  border: none;
+  background: transparent;
+  color: #111827;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+.password-field-wrap {
+  position: relative;
+}
+
+.password-field-wrap input {
+  padding-right: 44px;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #4b5563;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.error-row[hidden] {
+  display: none !important;
+}
+
+.error-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+.error-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btn-continue {
+  width: 100%;
+  height: 46px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #1f2124;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-continue:hover {
+  background: #111315;
+}
+
+.divider-line {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0 18px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.divider-line::before,
+.divider-line::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.btn-passkey {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #f3f4f6;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-passkey:hover {
+  background: #e5e7eb;
+}
+
+.social-auth-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-social-tile {
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #f3f4f6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-social-tile:hover {
+  background: #e5e7eb;
+}
+
+.login-prompt {
+  margin-top: 22px;
+  font-size: 13.5px;
+  color: #4b5563;
+}
+
+.login-prompt p {
+  margin: 0;
+}
+
+.login-prompt a {
+  color: #111827;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-prompt a:hover {
+  text-decoration: underline;
+}
+
+.logged-in-card {
+  text-align: center;
+  padding: 8px 4px;
+}
+
+.logged-in-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #111827;
+}
+
+.signed-in-email,
+.login-meta {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.btn-logout {
+  height: 44px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Footer */
+.shopify-legal-footer {
+  margin-top: 42px;
+  text-align: center;
+  color: #c7ccd4;
+}
+
+.need-help-link {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.need-help-link:hover {
+  text-decoration: underline;
+}
+
+.shopify-legal-footer .legal-line {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #c7ccd4;
+  white-space: nowrap;
+}
+
+.legal-line a {
+  color: #ffffff;
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .shopify-legal-footer .legal-line {
+    white-space: normal;
+    max-width: 440px;
+    margin: 0 auto;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  html,
+  body.login-body.shopify-login {
+    padding: 16px 14px 24px !important;
+  }
+
+  .shopify-login-card {
+    padding: 26px 20px 24px !important;
+    border-radius: 20px !important;
+  }
+
+  .social-auth-grid {
+    gap: 8px;
+  }
+}
